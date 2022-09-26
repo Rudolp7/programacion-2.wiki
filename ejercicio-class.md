@@ -1,71 +1,88 @@
-class Persona{
-Private String nombre;
-Private Int edad;
+class Principal{
+    public static void main(String arg[]){
 
-Public Persona(String nombre,int edad){
-   this.nombre=nombre,
-   this.edad=edad;
-}
-public String getNombre(){
-           getNombre;
-          return nombre;
-}
-public int getEdad(){
-           getEdad; 
 
-       return edad;
-  }
-
-}
-
-Class Cliente extends Persona{
-super.Persona(nombre,edad);
-Private int dinero;
-Private int rfc;
-
-Public Cliente(int dinero,int rfc){
-   getDinero;
-    getRfc;
-  }
-
-}
-
-Class Trabajador extends Persona{
-   super.Persona();
-   Private int Sueldo;
-   Private int num-Trabajador;
-
-Public Trabajador(int datosTrabajador){
-        this.sueldo;
-        num-Trabajador=0001;
-        getSueldo;
-        getNum-Tabajador;
     }
 }
 
-Class Asesor extends Trabajador{
-super.Trabajador();
-Private int Area;
+class Persona{
 
-Public Asesor(int Area){
-this.area=area;
-getArea;
-return Area;
-}
-}
+    private String nombre;
+    private int edad;
 
-Class Gerente extends Trabajador{
- super.Trabajador;
-private Int sucursal;
+    public Persona(String nombre,int edad){
+        this.nombre=nombre;
+        this.edad=edad;
+    }
 
-Public Asesor(int sucursal){
-  this.sucursal=sucursal;
-  getsucursal;
-  return sucursal;
-}
+    public String getnombre(){
+        return nombre;
+    }
+
+    public int getedad(){
+        return edad;
+    }
 }
 
-Class Principal{
-  public static void main(String arg[]){
-    Cliente cliente1=new Cliente("feliche",50,1.0,"sinrfc",0]; 
-     system.out.println(cliente1.getNombre());
+class Cliente extends Persona{
+    super.Persona(nombre,edad);
+    private int Dinero;
+    private int RFC;
+
+    public Cliente(int Dinero,int RFC){
+        this.Dinero=Dinero;
+        this.RFC=RFC;
+    }
+
+    public int getdinero(){
+        return Dinero;
+    }
+    public int getrfc(){
+        return RFC;
+    }
+
+}
+
+class Trabajador extends Persona{
+    super.Persona(nombre,edad);
+    private int sueldo;
+    private int numTrabajador;
+    public Trabajador(int sueldo,int numTrabajador){
+        this.sueldo=sueldo;
+        this.numTrabajador=numTranajador;
+    }
+    public int getsueldo(){
+        return sueldo;
+    }
+    public int getnumTrabajador(){
+        return numTrabajador;
+    }
+}
+
+class Asesor extends Trabajador{
+    super.Trabajador(sueldo,numTrabajador);
+    private int Area;
+
+    public Asesor(int Area){
+        this.Area=Area;
+
+    }
+    public int getArea(){
+        return Area;
+    }
+}
+
+class Gerente extends Trabajador{
+    super.Trabajador(sueldo,numTrabajador);
+    
+    private int sucursal;
+
+    public Gerente(int sucursal){
+        this.sucursal=sucursal;
+    }
+
+    public int getSucursal(){
+        return sucursal;
+    }
+}
+
